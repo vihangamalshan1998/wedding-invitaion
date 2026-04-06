@@ -1,0 +1,70 @@
+.wishesSection {
+    padding: 6rem 0;
+    background-color: var(--color-surface);
+    overflow: hidden;
+    color: var(--color-text); /* Standardize text color */
+}
+
+.carouselWrapper {
+    width: 100%;
+    margin-top: 3rem;
+    overflow: hidden;
+}
+
+.track {
+    display: flex;
+    gap: 2rem;
+    width: max-content;
+    animation: scroll 60s linear infinite;
+}
+
+.wishesSection h2 {
+    color: var(--color-accent); /* Use Gold for better contrast on dark */
+}
+
+@media (prefers-color-scheme: light) {
+    .wishesSection h2 {
+        color: var(--color-primary);
+    }
+}
+
+
+.wishCard {
+    background: #ffffff; /* Keep card white for contrast */
+    padding: 2.5rem;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--color-accent);
+    min-width: 350px;
+    max-width: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.wishText {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    color: #2C2C2C !important; /* Force dark text on white card */
+}
+
+.wishAuthor {
+    font-family: var(--font-sans);
+    font-weight: 700;
+    color: var(--color-primary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+@media (max-width: 768px) {
+    .wishCard { min-width: 300px; padding: 1.5rem; }
+    .track { animation-duration: 40s; }
+}

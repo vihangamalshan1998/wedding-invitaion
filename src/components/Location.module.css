@@ -1,0 +1,80 @@
+.locationSection {
+    background-color: var(--color-bg); /* Dark background */
+    padding: 3rem 0;
+    text-align: center;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.title {
+    color: var(--color-primary); /* Deep red from --color-primary */
+    font-size: 2.2rem;
+    font-family: var(--font-serif);
+    margin-bottom: 2.5rem;
+    font-weight: 500;
+}
+
+.qrCard {
+    background: white;
+    padding: 2.5rem;
+    border-radius: var(--radius-lg);
+    display: inline-block;
+    border: 2px solid var(--color-accent); /* Gold border from --color-accent */
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.4);
+    margin-bottom: 4rem;
+}
+
+.qrWrapper {
+    width: 220px;
+    height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qrImage {
+    max-width: 100%;
+    height: auto;
+}
+
+.summaryFooter {
+    background-color: var(--color-primary); /* Solid burgundy bar */
+    padding: 2rem 0;
+    margin-top: 1rem;
+    border-top: 2px solid var(--color-accent); /* Gold line on top of burgundy bar */
+}
+
+.names {
+    color: white;
+    font-size: 2.5rem;
+    font-family: var(--font-serif);
+    margin: 0;
+    font-weight: 400;
+}
+
+.date {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.1rem;
+    margin: 0.5rem 0 0;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: 1.8rem;
+    }
+    .qrCard {
+        padding: 1.5rem;
+    }
+    .qrWrapper {
+        width: 180px;
+        height: 180px;
+    }
+    .names {
+        font-size: 1.8rem;
+    }
+}

@@ -1,0 +1,118 @@
+.musicContainer {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.5rem;
+}
+
+.musicControls {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 0.5rem 1rem;
+    border-radius: 40px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid var(--color-accent);
+}
+
+.songInfo {
+    max-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    transition: max-width 0.5s ease, opacity 0.5s ease;
+    opacity: 0;
+    color: var(--color-primary);
+    font-family: var(--font-serif);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.musicControls:hover .songInfo,
+.musicControls.playing .songInfo {
+    max-width: 200px;
+    opacity: 1;
+    margin-right: 0.5rem;
+}
+
+.btnMusic {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: var(--color-primary);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: var(--shadow-lg);
+    border: 2px solid var(--color-accent);
+    transition: all 0.3s ease;
+    font-size: 1.2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.btnMusic:hover {
+    transform: scale(1.1);
+    box-shadow: var(--shadow-gold);
+}
+
+.btnMusic.playing {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(128, 0, 32, 0.4); }
+    70% { transform: scale(1.05); box-shadow: 0 0 0 15px rgba(128, 0, 32, 0); }
+    100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(128, 0, 32, 0); }
+}
+
+.visualizer {
+    display: flex;
+    align-items: flex-end;
+    gap: 2px;
+    height: 15px;
+    margin-left: 5px;
+}
+
+.bar {
+    width: 3px;
+    background-color: var(--color-accent);
+    animation: visualize 1s ease-in-out infinite;
+}
+
+.bar:nth-child(1) { height: 60%; animation-delay: 0.1s; }
+.bar:nth-child(2) { height: 100%; animation-delay: 0.2s; }
+.bar:nth-child(3) { height: 70%; animation-delay: 0.3s; }
+
+@keyframes visualize {
+    0%, 100% { transform: scaleY(1); }
+    50% { transform: scaleY(0.4); }
+}
+
+.nextBtn {
+    background: transparent;
+    border: none;
+    color: var(--color-primary);
+    cursor: pointer;
+    font-size: 1rem;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease;
+}
+
+.nextBtn:hover {
+    transform: translateX(3px);
+    color: var(--color-accent);
+}

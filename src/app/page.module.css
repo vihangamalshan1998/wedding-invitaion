@@ -1,0 +1,225 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  color: #fff;
+}
+
+.heroBackground {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+  /* Darken the image slightly so text is readable */
+  filter: brightness(0.7);
+}
+
+.heroOverlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(to bottom, rgba(128, 0, 32, 0.4), rgba(0, 0, 0, 0.6));
+  z-index: -1;
+}
+
+.heroContent {
+  padding: 2rem;
+  max-width: 800px;
+}
+
+.date {
+  font-family: var(--font-sans);
+  font-size: 1.1rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  color: var(--color-accent);
+}
+
+.names {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 10vw, 5rem); /* Slightly smaller max to help fit */
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #fff;
+  text-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  white-space: nowrap; /* Force same line */
+}
+
+.invitationText {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-style: italic;
+  margin-bottom: 2rem;
+  font-weight: 300;
+}
+
+/* Our Story section */
+.storySection {
+  padding: 6rem 1.5rem;
+  background-color: var(--color-bg);
+  text-align: center;
+}
+
+.sectionTitle {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--color-primary);
+}
+
+.storyContent {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+  line-height: 1.8;
+}
+
+/* RSVP Section */
+.rsvpSection {
+  padding: 6rem 1.5rem;
+  background-color: var(--color-surface);
+  position: relative;
+}
+
+.rsvpContainer {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  text-align: left;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.label {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--color-text);
+}
+
+.input, .textarea, .select {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.input:focus, .textarea:focus, .select:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(128, 0, 32, 0.1);
+}
+
+.textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.radioGroup {
+  display: flex;
+  gap: 2rem;
+  margin-top: 0.5rem;
+}
+
+.radioLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  font-size: 1rem;
+  color: var(--color-text-muted);
+}
+
+.radioInput {
+  accent-color: var(--color-primary);
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+.statusMessage {
+  padding: 1rem;
+  border-radius: var(--radius-sm);
+  text-align: center;
+  font-weight: 500;
+}
+
+.statusSuccess {
+  background-color: rgba(46, 204, 113, 0.1);
+  color: #27ae60;
+  border: 1px solid #2ecc71;
+}
+
+.statusError {
+  background-color: rgba(231, 76, 60, 0.1);
+  color: #c0392b;
+  border: 1px solid #e74c3c;
+}
+
+.footer {
+  padding: 4rem 1.5rem;
+  background-color: var(--color-primary);
+  color: #fff;
+  text-align: center;
+  border-top: 5px solid var(--color-accent);
+}
+
+.namesFooter {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: 2px;
+}
+
+.qrSection {
+    background-color: var(--color-bg);
+    padding: 4rem 1.5rem;
+    text-align: center;
+}
+
+.qrTitle {
+    font-family: var(--font-serif);
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+    color: var(--color-primary);
+}
+
+.qrWrapper {
+    display: inline-block;
+    padding: 1.5rem;
+    background: white;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    border: 2px solid var(--color-accent);
+}
+
+.qrImage {
+    display: block;
+}
+
+
