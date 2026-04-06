@@ -17,4 +17,5 @@ model Rsvp {
   isAttending Boolean
   guestCount  Int      @default(1)
   wishes      String?
-  createdAt   DateTime @default(now()
+  createdAt   DateTime @default(now())
+}
