@@ -37,6 +37,7 @@ export async function submitRsvp(formData: FormData) {
     
     // Revalidate admin page so the new RSVP shows up
     revalidatePath('/admin')
+    revalidatePath('/')
     
     return { success: true }
   } catch (error) {
@@ -49,10 +50,10 @@ export async function getWishes() {
   try {
     const wishes = await prisma.rsvp.findMany({
       where: {
-        isAttending: true,
-        wishes: {
-          not: ""
-        }
+        AND: [
+          { wishes: { not: null } },
+          { wishes: { not: "" } }
+        ]
       },
       select: {
         name: true,
