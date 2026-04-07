@@ -29,7 +29,7 @@ export default async function Home() {
                 <div className={`${styles.heroContent} animate-fade-in`}>
                     <p className={styles.date}>Save the Date | Thursday, May 7, 2026</p>
                     <h1 className={styles.names}>Vihanga & Sanara</h1>
-                    <p className={styles.invitationText}>Ramadia Grand</p>
+                    <p className={styles.invitationText}>Ramadia Grand | Morning | 9:00 AM - 4:20 PM</p>
                     <a href="#rsvp" className="btn btn-accent delay-500 animate-fade-in">RSVP Now</a>
                 </div>
             </section>

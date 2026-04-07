@@ -25,7 +25,7 @@ const Location = () => {
 
             <div className={styles.summaryFooter}>
                 <h3 className={styles.names}>Vihanga & Sanara</h3>
-                <p className={styles.date}>07.05.2026</p>
+                <p className={styles.date}>07.05.2026 | Morning | 9:00 AM - 4:20 PM</p>
             </div>
         </section>
     );
